@@ -4,11 +4,24 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-TARGET_UNOFFICIAL_BUILD_ID := isaidme0w
-
 # Inherit from those products. Most specific first.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
+
+# DerpFest specific flags
+
+DERPFEST_BUILD_TYPE := Dev
+WITH_GMS := true
+
+DERP_BOOTANIMATION := default
+TARGET_SUPPORTS_BLUR := true
+
+TARGET_INCLUDE_ACCORD := true
+TARGET_FACE_UNLOCK_SUPPORTED := false
+TARGET_SUPPORTS_QUICK_TAP := false
+
+TARGET_EXCLUDE_BACKUPTOOL := false
+TARGET_DISABLE_EPPE := false
 
 # Inherit some common lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
