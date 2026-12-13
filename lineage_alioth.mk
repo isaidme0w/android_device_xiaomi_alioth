@@ -10,7 +10,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # DerpFest specific flags
 
-DERPFEST_BUILD_TYPE := Dev
+DERPFEST_BUILD_TYPE := Community
 WITH_GMS := true
 
 DERP_BOOTANIMATION := legacy
