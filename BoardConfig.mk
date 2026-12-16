@@ -17,7 +17,6 @@ TARGET_SCREEN_DENSITY := 440
 
 # Kernel
 TARGET_KERNEL_CONFIG += vendor/xiaomi/alioth.config
-TARGET_KERNEL_CONFIG += vendor/xiaomi/magictime-common.config
 
 # OTA assert
 TARGET_OTA_ASSERT_DEVICE := alioth,aliothin
