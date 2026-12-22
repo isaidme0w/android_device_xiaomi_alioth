@@ -13,17 +13,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 DERPFEST_BUILD_TYPE := Community
 WITH_GMS := true
 
-DERP_BOOTANIMATION := none
-TARGET_SUPPORTS_BLUR := true
-
-TARGET_INCLUDE_ACCORD := true
-TARGET_FACE_UNLOCK_SUPPORTED := true
-TARGET_SUPPORTS_QUICK_TAP := true
-
-TARGET_EXCLUDE_BACKUPTOOL := false
-TARGET_DISABLE_EPPE := false
-
-# Inherit some common lineage stuff.
+# Inherit some common DerpFest stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Inherit from alioth device
